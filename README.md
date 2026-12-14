@@ -2,6 +2,8 @@
 
 Security researcher — privilege escalation, cloud-agent security, and source-level vulnerability research. I find real, exploitable bugs and report them responsibly. I also build AI products and ship full-stack software.
 
+**Personal page:** https://m8seven.github.io/
+
 **Portfolio:** https://vmbridge.dev/
 
 ### Security research
